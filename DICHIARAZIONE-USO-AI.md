@@ -1,6 +1,6 @@
 
 
-Durante lo sviluppo del progetto sono stati utilizzati strumenti di intelligenza artificiale (in particolare ChatGPT) come supporto allo sviluppo.
+Durante lo sviluppo del progetto sono stati utilizzati strumenti di intelligenza artificiale (in particolare Qwen Studio) come supporto allo sviluppo.
 
 ## Utilizzo di ChatGPT
 L'AI è stata utilizzata per:
@@ -14,7 +14,7 @@ L'AI è stata utilizzata per:
 Tutto il codice è stato:
 - Compreso, analizzato e modificato manualmente.
 - Adattato alla specifica struttura e logica del progetto.
-- Testato, debuggato e corretto personalmente.
+- Testato e corretto personalmente.
 L'AI è stata utilizzata esclusivamente come supporto e non come sostituto del processo di sviluppo.
 
 ## Conclusione
