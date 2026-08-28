@@ -3,7 +3,7 @@
 Il progetto The Quiet Forest è un RPG a esplorazione con combattimenti a turni e gestione delle risorse.
 
 ## Esplorazione della mappa
-Il giocatore può muoversi all'interno di un bosco rappresentato da una mappa interattiva. La mappa presenta cinque location principali: Cascate, Palude, Bosco, Cimitero e la Capanna. Le location già esplorate e "pacificate" vengono disabilitate visivamente per indicare al giocatore che non contengono più minacce.
+Il giocatore non può muoversi fisicamente all'interno di un bosco rappresentato da una mappa interattiva. La mappa presenta cinque location principali: Cascate, Palude, Bosco, Cimitero e la Capanna. Le location già esplorate e "pacificate" vengono disabilitate visivamente per indicare al giocatore che non contengono più minacce.
 
 ## Sistema di combattimento
 Il gioco include un sistema di combattimento a turni tra la strega e i mostri del bosco. Durante il combattimento, il giocatore può scegliere tra diverse azioni:
