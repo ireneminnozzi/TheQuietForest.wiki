@@ -1,36 +1,18 @@
 
 
-Il progetto è stato sviluppato applicando i principi SOLID per garantire un codice robusto, manutenibile e facilmente estendibile. Di seguito sono riportati esempi concreti di come ogni principio è stato applicato nel progetto.
+Il progetto è stato sviluppato applicando i principi SOLID per garantire un codice robusto e manutenibile.
 
----
+## Single Responsibility Principle (SRP)
+Ogni classe ha una singola responsabilità. Ad esempio, il sistema di combattimento è diviso in CombatSystem (che si occupa solo dei calcoli matematici dei danni, stateless) e CombatSession (che gestisce lo stato e i turni del combattimento, stateful). Anche la persistenza è separata: SaveData contiene i dati, GamePersistence gestisce il file I/O.
 
-## S - Single Responsibility Principle (Principio di Responsabilità Singola)
+## Open/Closed Principle (OCP)
+Il sistema è aperto alle estensioni ma chiuso alle modifiche. L'uso di Factory (come PotionFactory) permette di cambiare le logiche di generazione delle ricompense senza toccare il GameEngine. L'uso di Enum per gli incantesimi e le pozioni permette di aggiungere nuovi tipi modificando solo la definizione dell'Enum.
 
-**Definizione:** Una classe deve avere una sola responsabilità, ovvero un solo motivo per cambiare.
+## Liskov Substitution Principle (LSP)
+La gerarchia delle entità rispetta la sostituibilità. La classe base Entity definisce il contratto per salute e nome, e le sottoclassi Witch e Monster possono essere scambiate in contesti polimorfici senza rompere la logica del gioco.
 
-### Esempio 1: Separazione tra CombatSystem e CombatSession
+## Interface Segregation Principle (ISP)
+Le interfacce sono piccole e specifiche. L'interfaccia Spell è implementata dall'Enum SpellType, garantendo che solo i metodi necessari per gli incantesimi siano esposti.
 
-Il sistema di combattimento è stato diviso in due classi con responsabilità distinte:
-
-- **CombatSystem** (stateless): si occupa esclusivamente dei calcoli matematici (danno inflitto, probabilità di colpo critico, calcolo della fuga). Non mantiene alcuno stato.
-- **CombatSession** (stateful): gestisce lo stato del combattimento (turno corrente, mostro attivo, strega attiva, log delle azioni).
-
-```java
-// CombatSystem: solo calcoli, nessuna memoria di stato
-public class CombatSystem {
-    public CombatResult calculateAttack(Entity attacker, Entity defender) {
-        int damage = attacker.getPower() - defender.getDefense();
-        return new CombatResult(damage, false);
-    }
-}
-
-// CombatSession: solo gestione dello stato del combattimento
-public class CombatSession {
-    private Monster currentMonster;
-    private Witch witch;
-    private List<CombatEntry> log;
-    
-    public void performTurn(CombatAction action) {
-        // delega i calcoli a CombatSystem
-    }
-}
+## Dependency Inversion Principle (DIP)
+I moduli di alto livello non dipendono da quelli di basso livello. Il GameEngine non dipende direttamente da java.util.Random, ma da una nostra astrazione GameRandom, permettendo di controllare il seed per test deterministici e persistenza.
