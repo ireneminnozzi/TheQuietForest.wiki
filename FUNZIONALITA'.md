@@ -1,4 +1,4 @@
-# Funzionalità
+
 
 Il progetto The Quiet Forest è un RPG a esplorazione con combattimenti a turni e gestione delle risorse.
 
