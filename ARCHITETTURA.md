@@ -1,4 +1,3 @@
-# Architettura
 
 Il progetto segue una struttura basata sulla separazione tra logica di gioco, persistenza e interfaccia grafica, rispettando il pattern MVC.
 
