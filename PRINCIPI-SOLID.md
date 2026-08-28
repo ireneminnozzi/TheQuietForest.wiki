@@ -1,4 +1,3 @@
-# Principi SOLID 
 
 Il progetto è stato sviluppato applicando i principi SOLID per garantire un codice robusto e manutenibile.
 
