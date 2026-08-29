@@ -11,7 +11,7 @@ Il codice è stato strutturato in package ben definiti:
 ## Problemi rilevati e soluzioni (Refactoring)
 
 ### 1. Rimozione del Dead Code
-Durante lo sviluppo, sono stati identificati metodi e variabili non utilizzati, come la lista knownSpells e i relativi metodi learnSpell() e knowsSpell() nella classe Witch. Poiché la strega conosceva tutti gli incantesimi fin dall'inizio e non c'era un sistema di apprendimento progressivo, queste strutture violavano il principio YAGNI (You Ain't Gonna Need It). Sono state rimosse per semplificare il codice.
+Durante lo sviluppo, sono stati identificati metodi e variabili non utilizzati, come la lista knownSpells e i relativi metodi learnSpell() e knowsSpell() nella classe Witch. Poiché la strega conosceva tutti gli incantesimi fin dall'inizio e non c'era un sistema di apprendimento progressivo, queste strutture erano ridondanti. Sono state rimosse per semplificare il codice.
 
 ### 2. Violazione del principio DRY nella navigazione
 Inizialmente, ogni Controller (Menu, Map, Combat, ecc.) conteneva un metodo changeScene() duplicato per caricare i file FXML e gestire il fullscreen. Questo violava il principio DRY (Don't Repeat Yourself). 
